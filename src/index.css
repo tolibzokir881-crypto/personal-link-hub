@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #0F0F0F;
+    --color-card: #171717;
+    --color-primary: #F0F4FF;
+    --color-secondary: #9CA3AF;
+    --color-accent: #0052FF;
+
+    --font-sans: 'Inter', sans-serif;
+
+    --radius-card: 28px;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
